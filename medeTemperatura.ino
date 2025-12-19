@@ -15,18 +15,18 @@
 #include <ESP_Mail_Client.h>
 #include "DHT.h"
 
-#define WIFI_SSID "moto"
-#define WIFI_PASSWORD "12345678"
+#define WIFI_SSID "PRESAL"
+#define WIFI_PASSWORD "lagesed2009"
 
 /** Configurações SMTP */
 #define SMTP_HOST "smtp.gmail.com"
 #define SMTP_PORT esp_mail_smtp_port_587
 #define AUTHOR_EMAIL "juliabarbosa068@gmail.com"
 #define AUTHOR_PASSWORD "ibtq iyca icba hsla"
-#define RECIPIENT_EMAIL "juliabarf.dev@gmail.com"
+#define RECIPIENT_EMAIL "luiz.migueldovalle@gmail.com"
 
 /** Configurações DHT */
-#define DHTPIN 14
+#define DHTPIN 27
 #define DHTTYPE DHT11
 
 DHT dht(DHTPIN, DHTTYPE);
